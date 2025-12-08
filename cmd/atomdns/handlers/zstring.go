@@ -16,6 +16,7 @@ import (
 	"codeberg.org/miekg/dns/cmd/atomdns/handlers/geoip"
 	"codeberg.org/miekg/dns/cmd/atomdns/handlers/id"
 	"codeberg.org/miekg/dns/cmd/atomdns/handlers/kill"
+	"codeberg.org/miekg/dns/cmd/atomdns/handlers/gslb"
 	"codeberg.org/miekg/dns/cmd/atomdns/handlers/log"
 	"codeberg.org/miekg/dns/cmd/atomdns/handlers/metrics"
 	"codeberg.org/miekg/dns/cmd/atomdns/handlers/msgcache"
@@ -43,8 +44,13 @@ var StringToHandler = map[string]func() Handler{
 	"drunk":    func() Handler { return new(drunk.Drunk) },
 	"ecs":      func() Handler { return new(ecs.Ecs) },
 	"geoip":    func() Handler { return new(geoip.Geoip) },
+<<<<<<< HEAD
 	"id":       func() Handler { return new(id.Id) },
 	"kill":     func() Handler { return new(kill.Kill) },
+||||||| parent of 2878cdf (Some toying with _gslb_ handler)
+=======
+	"gslb":     func() Handler { return new(gslb.Gslb) },
+>>>>>>> 2878cdf (Some toying with _gslb_ handler)
 	"log":      func() Handler { return new(log.Log) },
 	"metrics":  func() Handler { return new(metrics.Metrics) },
 	"msgcache": func() Handler { return new(msgcache.Msgcache) },
